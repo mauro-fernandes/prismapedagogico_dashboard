@@ -1,0 +1,15 @@
+Collecting fpdf2
+  Downloading fpdf2-2.8.7-py3-none-any.whl.metadata (81 kB)
+Collecting kaleido<1.0,>=0.2.1
+  Downloading kaleido-0.2.1-py2.py3-none-win_amd64.whl.metadata (15 kB)
+Collecting defusedxml (from fpdf2)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Requirement already satisfied: Pillow!=9.2.*,>=8.3.2 in c:\users\mauro\appdata\local\programs\python\python310\lib\site-packages (from fpdf2) (12.1.1)
+Requirement already satisfied: fonttools>=4.34.0 in c:\users\mauro\appdata\local\programs\python\python310\lib\site-packages (from fpdf2) (4.62.1)
+Downloading kaleido-0.2.1-py2.py3-none-win_amd64.whl (65.9 MB)
+   ---------------------------------------- 65.9/65.9 MB 3.3 MB/s  0:00:20
+Downloading fpdf2-2.8.7-py3-none-any.whl (327 kB)
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Installing collected packages: kaleido, defusedxml, fpdf2
+
+Successfully installed defusedxml-0.7.1 fpdf2-2.8.7 kaleido-0.2.1

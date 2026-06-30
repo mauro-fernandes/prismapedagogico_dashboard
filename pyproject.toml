@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prisma-pedagogico"
+version = "0.1.0"
+description = "Projeto Python Prisma Pedagogico"
+readme = "README.md"
+requires-python = "^3.10"
+authors = [{ name = "Mauro" }]
+dependencies = [
+    "streamlit>=1.36.0",
+    "pandas>=2.2.0",
+    "plotly>=5.20.0",
+    "fpdf2>=2.8.0",
+    "kaleido>=1.0.0",
+]
+
+[project.scripts]
+prisma-pedagogico = "prisma_pedagogico.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

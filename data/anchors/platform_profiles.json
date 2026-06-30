@@ -1,0 +1,33 @@
+{
+  "ced_internal": {
+    "description": "Perfil inicial para exportacoes internas do CED 01",
+    "aliases": {
+      "Segmento": ["Segmento"],
+      "Turma": ["Turma"],
+      "Unidade": ["Unidade"],
+      "N_Alunos": ["N_Alunos", "N Alunos"],
+      "Media_Portugues": ["Media_Portugues", "Media Portugues"],
+      "Media_Matematica": ["Media_Matematica", "Media Matematica"],
+      "Pior_Habilidade_Port": ["Pior_Habilidade_Port"],
+      "Pior_Habilidade_Mat": ["Pior_Habilidade_Mat"]
+    },
+    "segment_value_map": {
+      "2 Seg": "2º Segmento",
+      "3 Seg": "3º Segmento"
+    }
+  },
+  "generic_export": {
+    "description": "Perfil inicial para mapeamento de exportacoes externas",
+    "aliases": {
+      "Segmento": ["segment", "segmento", "etapa"],
+      "Turma": ["class", "turma", "classe"],
+      "Unidade": ["school_unit", "unidade", "campus"],
+      "N_Alunos": ["students", "n_students", "total_students"],
+      "Media_Portugues": ["port_score", "portugues_media", "port_avg"],
+      "Media_Matematica": ["math_score", "matematica_media", "math_avg"],
+      "Pior_Habilidade_Port": ["port_bottleneck", "habilidade_port"],
+      "Pior_Habilidade_Mat": ["math_bottleneck", "habilidade_mat"]
+    },
+    "segment_value_map": {}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required_columns": [
+    "question_number",
+    "key_letter",
+    "point_value"
+  ],
+  "optional_columns": [
+    "tags",
+    "disciplina",
+    "segmento"
+  ]
+}
+

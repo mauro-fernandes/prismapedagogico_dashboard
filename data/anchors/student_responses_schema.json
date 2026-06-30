@@ -1,0 +1,15 @@
+{
+  "required_columns": [
+    "quiz_name",
+    "class_name",
+    "zipgrade_id",
+    "external_id",
+    "first_name",
+    "last_name",
+    "num_questions",
+    "num_correct",
+    "percent_correct"
+  ],
+  "minimum_question_columns": 1,
+  "question_column_pattern": "^Q\\d+$"
+}
